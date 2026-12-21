@@ -61,7 +61,7 @@ EPG Sources are from:
 | 51zmt.top cc | [51zmt_cc.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Mon Dec 21 2026 09:35:05 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 09:43:32 GMT+0000 (Coordinated Universal Time)**
 
 See <https://geschirr92.github.io/iptv-sources/> to get more.
 
