@@ -12,6 +12,8 @@
 
 把它复制到支持 M3U 的播放器（VLC、Kodi、TiviMate 等）里，添加为网络订阅即可。
 
+注意要复制以 `.m3u` 结尾的完整链接，不要把网页地址本身当成源。
+
 - 想先测试播放器：<https://geschirr92.github.io/iptv-sources/o_s_cn_cctv.m3u>
 - TVBox 直播源：<https://geschirr92.github.io/iptv-sources/tvbox/tvbox.json>
 - EPG 节目单示例：<https://geschirr92.github.io/iptv-sources/epg/51zmt.xml>
@@ -27,6 +29,8 @@
 - 手动触发时（Actions → Update and deploy → Run workflow）。
 
 工作流会执行 `yarn install`、`yarn build`、`yarn m3u`，然后把生成结果发布到 `gh-pages` 分支，由 GitHub Pages 对外提供。
+
+直播源中的部分频道可能随时失效；页面会每 2 小时自动更新。TVBox 的 `tvbox.json` 只包含直播源，应填在“直播设置 → 直播源/直播地址”等入口，而不是影视点播的“配置地址”。
 
 ## 来源与许可
 
