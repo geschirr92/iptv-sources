@@ -1,4 +1,4 @@
-# List for **YueChan-Live IPTV**(Rollback)
+# List for **YueChan-Live IPTV**
 
 > M3U: [ycl_iptv.m3u](https://geschirr92.github.io/iptv-sources/ycl_iptv.m3u), TXT: [ycl_iptv.txt](https://geschirr92.github.io/iptv-sources/txt/ycl_iptv.txt)
 
@@ -101,4 +101,4 @@
 | 95 | 少儿动画 | IPv4 直链 | <rtp://239.3.1.199:9000> |
 | 96 | 动画高清 | IPv4 直链 | <rtp://239.3.1.80:4120> |
 
-Updated at **Mon Dec 21 2026 09:49:23 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 09:51:51 GMT+0000 (Coordinated Universal Time)**

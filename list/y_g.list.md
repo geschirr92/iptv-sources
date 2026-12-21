@@ -1,4 +1,4 @@
-# List for **YanG-1989 Gather**(Rollback)
+# List for **YanG-1989 Gather**
 
 > M3U: [y_g.m3u](https://geschirr92.github.io/iptv-sources/y_g.m3u), TXT: [y_g.txt](https://geschirr92.github.io/iptv-sources/txt/y_g.txt)
 
@@ -128,4 +128,4 @@
 | 122 | 猫和老鼠「动漫」 | cdn.ttvb.eu.org | <https://cdn.ttvb.eu.org/huya/11352879> |
 | 123 | 中华小当家「动漫」 | cdn.ttvb.eu.org | <https://cdn.ttvb.eu.org/huya/11342413> |
 
-Updated at **Mon Dec 21 2026 09:49:23 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 09:51:51 GMT+0000 (Coordinated Universal Time)**

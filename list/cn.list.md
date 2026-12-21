@@ -149,4 +149,4 @@
 | 143 | [HD]云南都市 | stream1.freetv.fun | <https://stream1.freetv.fun/c7f89783268c13760aff864a0e464360ea9335ac3ef8a5ef52a354d7fd305ef2.m3u8> |
 | 144 | [BD]黑龙江卫视 | stream1.freetv.fun | <https://stream1.freetv.fun/cfa2ed9d4f96d20f3dd2eb920e17de8ecd8482cfff2328d8cfdcaba050a03a4b.m3u8> |
 
-Updated at **Mon Dec 21 2026 09:49:23 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 09:51:52 GMT+0000 (Coordinated Universal Time)**
