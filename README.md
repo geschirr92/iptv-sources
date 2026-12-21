@@ -37,6 +37,23 @@
 
 > 这份 JSON 只提供直播（Live）源，不包含影视点播站点。
 
+### MisaTV 手机 / 电视 App
+
+> MisaTV 首页的“导入订阅”是用来导入影视点播站点的，不是直播源入口。我们的项目只提供直播源，不能在这个页面导入。
+
+看直播请按下面操作：
+
+1. 打开 MisaTV，点底部导航栏的“直播”；
+2. 在直播页里找到“直播源管理”“添加直播源”或“源管理”；
+3. 选择添加 M3U（或 TXT）源，粘贴下面的链接；
+4. 保存后返回直播页，刷新频道列表。
+
+```text
+https://geschirr92.github.io/iptv-sources/o_s_cn.m3u
+```
+
+如果选的是“粘贴 JSON”输入框，它只接受 JSON 文本，不能填网址；把网址粘进去会提示“不是合法 JSON 对象”。
+
 ### EPG 节目单
 
 节目单地址示例，全部节目单在下方 EPG 表格里：
@@ -139,7 +156,7 @@ EPG 来源：
 | 51zmt.top cc | [51zmt_cc.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Mon Dec 21 2026 09:53:59 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 10:01:05 GMT+0000 (Coordinated Universal Time)**
 
 ## LICENSE
 
