@@ -361,4 +361,4 @@
 | 355 | Hunan Entertainment Channel | IPv4 直链 | <http://192.151.150.154/live/hnyl.m3u8> |
 | 356 | Guizhou TV (2160p) | gc6b9g2jvpee.gzstv.com | <https://gc6b9g2jvpee.gzstv.com/live/20261203zbtest_4K.m3u8> |
 
-Updated at **Mon Dec 21 2026 10:05:08 GMT+0000 (Coordinated Universal Time)**
+Updated at **Mon Dec 21 2026 19:40:33 GMT+0000 (Coordinated Universal Time)**

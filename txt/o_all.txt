@@ -3423,7 +3423,7 @@ Hit_FM_(1080p),https://hitfm.nfthost.net/hls/hitfm/live_all/playlist.m3u8
 Hitradio_O3_(720p),https://studiocam-oe3.mdn.ors.at/orf/studiocam_oe3/q6a/manifest.mpd
 Hits_360_TV_(720p)_[Not_24/7],http://cm.hostlagarto.com:8081/hits360tv/hits360HD.myStream/playlist.m3u8
 HMI_PROMZ_NEWS_(720p),https://video1.getstreamhosting.com:1936/8326/8326/playlist.m3u8
-HTV_(720p),http://45.171.64.30:6060/play/a012/index.m3u8
+HTV_(1080p),http://190.121.140.222:8081/HTV/index.m3u8
 Hype_Radio_TV_(1080p),https://stream.hyperadio.nl/tv/master.m3u8
 Hype_Visual_Radio_(1080p),https://streammix.alsolnet.com/hyperadio/live/playlist.m3u8
 Identite_Tele_Caraibes_(548p),https://vdo2.pro-fhi.net:3769/stream/play.m3u8
@@ -6830,7 +6830,6 @@ Radio_Ritmo_FM_(1080p)_[Not_24/7],https://panel.tvstream.cl:1936/8046/8046/playl
 Radio_Studio_Delta_TV_(1080p)_[Not_24/7],https://5ce9406b73c33.streamlock.net/RSD/ngrp:livestream_all/playlist.m3u8
 Radio_Taormina_Sicilia_(720p)_[Not_24/7],https://stream2.xdevel.com/video1s3-7/stream/playlist.m3u8
 Radio_Televizija_Banovina_(1080p)_[Not_24/7],https://pool.alter-media.hr:1936/live/myStream/playlist.m3u8?DVR=
-Radio_Ticino_Channel_(1080p),https://radioticino.com/tv.m3u8
 Radio_TV_Neuquen_(720p)_[Not_24/7],https://media.neuquen.gov.ar/rtn/television/playlist.m3u8
 Radio_Yaqeen_Jordan_City_View_(1080p)_[Not_24/7],http://45.63.116.205/hls4/stream1.m3u8
 Rai_1_(1080p),http://team-tv.co:81/rai1/index.m3u8
@@ -8540,6 +8539,7 @@ Eurosport_2_Polska_(1080p),http://57.128.210.196:8080/263/index.m3u8
 Eurovision_Sport_(1080p),https://amg26268-amg26268c34-amgplt0018.playout.now3.amagi.tv/ts-us-e2-n1/playlist/amg26268-amg26268c34-amgplt0018/playlist.m3u8
 Extreme_Sports_Channel_(576p),http://46.32.176.50/extremesport/index.m3u8
 F1_Channel_(1080p),https://amg12058-c15studio-amg12058c1-lg-us-5787.playouts.now.amagi.tv/playlist.m3u8
+FanDuel_TV_(720p),http://edge02.cdn.omxx.net/live/en/us/unit/fox_sports_racing/index.m3u8
 Fast&FunBox,https://dash3.antik.sk/live/test_fast_and_funbox_medium_atk/playlist.m3u8
 FB_TV_(720p),http://1hskrdto.rocketcdn.com/fenerbahcetv.smil/playlist.m3u8
 FCK_Lovinderne,https://jmp2.uk/plu-68ac5403de4a734954b5ab75.m3u8
@@ -9281,6 +9281,7 @@ Wild_TV_(1080p),https://dfhsahpa45kk2.cloudfront.net/scheduler/scheduleMaster/47
 Entertainment;News,#genre#
 30A_Georgia_Hollywood_Review_(720p),https://30a-tv.com/gh.m3u8
 E!_Latin_America_(1080p),http://bantel-cdn1.iptvperu.tv:1935/btnscrtn/entertainment.stream/playlist.m3u8
+E!_Latin_America_Andes_(720p),https://streaming.onnethn.com/E_ENTERTAINMENT/playlist.m3u8
 E!_Latin_America_Colombia_(1080p),http://38.134.250.110:8000/play/a00x/index.m3u8
 E!_Latin_America_Mexico_(720p),http://72.1.184.5:8089/play/a05d/index.m3u8
 Entertainment_Tonight_(1080p),https://enterbcef94b.airspace-cdn.cbsivideo.com/master.m3u8
