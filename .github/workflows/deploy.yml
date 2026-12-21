@@ -20,6 +20,9 @@ jobs:
 
     env:
       CUSTOM_URL: https://geschirr92.github.io/iptv-sources
+      # GitHub Actions 可以直接访问 raw.githubusercontent.com；
+      # 走第三方代理时抓取会失败并回退到旧的上游镜像，这里关闭代理以获取最新源。
+      CLOSE_SOURCE_PROXY: "true"
 
     steps:
       - uses: actions/checkout@v4
