@@ -138,7 +138,7 @@ EPG 来源：
 | epg.pw China National | [cn_n.m3u](https://geschirr92.github.io/iptv-sources/cn_n.m3u) <br> [cn_n.txt](https://geschirr92.github.io/iptv-sources/txt/cn_n.txt) | [List for epg.pw China National](https://geschirr92.github.io/iptv-sources/list/cn_n.list) | 8 | - |
 | epg.pw China Country | [cn_c.m3u](https://geschirr92.github.io/iptv-sources/cn_c.m3u) <br> [cn_c.txt](https://geschirr92.github.io/iptv-sources/txt/cn_c.txt) | [List for epg.pw China Country](https://geschirr92.github.io/iptv-sources/list/cn_c.list) | 104 | - |
 | epg.pw China Province | [cn_p.m3u](https://geschirr92.github.io/iptv-sources/cn_p.m3u) <br> [cn_p.txt](https://geschirr92.github.io/iptv-sources/txt/cn_p.txt) | [List for epg.pw China Province](https://geschirr92.github.io/iptv-sources/list/cn_p.list) | 34 | - |
-| epg.pw All | [all.m3u](https://geschirr92.github.io/iptv-sources/all.m3u) <br> [all.txt](https://geschirr92.github.io/iptv-sources/txt/all.txt) | [List for epg.pw All](https://geschirr92.github.io/iptv-sources/list/all.list) | 125 | - |
+| epg.pw All | [all.m3u](https://geschirr92.github.io/iptv-sources/all.m3u) <br> [all.txt](https://geschirr92.github.io/iptv-sources/txt/all.txt) | [List for epg.pw All](https://geschirr92.github.io/iptv-sources/list/all.list) | 124 | - |
 | qwerttvv/Beijing-IPTV IPTV Unicom | [q_bj_iptv_unicom.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_unicom.m3u) <br> [q_bj_iptv_unicom.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_unicom.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_unicom.list) | 135 | - |
 | qwerttvv/Beijing-IPTV IPTV Unicom Multicast | [q_bj_iptv_unicom_m.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_unicom_m.m3u) <br> [q_bj_iptv_unicom_m.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_unicom_m.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom Multicast](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_unicom_m.list) | 135 | - |
 | qwerttvv/Beijing-IPTV IPTV Mobile | [q_bj_iptv_mobile.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_mobile.m3u) <br> [q_bj_iptv_mobile.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_mobile.txt) | [List for qwerttvv/Beijing-IPTV IPTV Mobile](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_mobile.list) | 135 | - |
@@ -154,7 +154,7 @@ EPG 来源：
 | 51zmt.top cc | [51zmt_cc.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Thu Dec 24 2026 05:20:11 GMT+0000 (Coordinated Universal Time)**
+Updated at **Thu Dec 24 2026 13:15:27 GMT+0000 (Coordinated Universal Time)**
 
 ## LICENSE
 
