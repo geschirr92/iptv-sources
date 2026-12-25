@@ -134,7 +134,7 @@ EPG 来源：
 | iptv.org stream China 112114 | [o_s_cn_112114.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_112114.m3u) <br> [o_s_cn_112114.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_112114.txt) | [List for iptv.org stream China 112114](https://geschirr92.github.io/iptv-sources/list/o_s_cn_112114.list) | 16 | - |
 | iptv.org stream China CCTV | [o_s_cn_cctv.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_cctv.m3u) <br> [o_s_cn_cctv.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_cctv.txt) | [List for iptv.org stream China CCTV](https://geschirr92.github.io/iptv-sources/list/o_s_cn_cctv.list) | 14 | - |
 | iptv.org stream China CGTN | [o_s_cn_cgtn.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_cgtn.m3u) <br> [o_s_cn_cgtn.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_cgtn.txt) | [List for iptv.org stream China CGTN](https://geschirr92.github.io/iptv-sources/list/o_s_cn_cgtn.list) | 12 | - |
-| epg.pw China | [cn.m3u](https://geschirr92.github.io/iptv-sources/cn.m3u) <br> [cn.txt](https://geschirr92.github.io/iptv-sources/txt/cn.txt) | [List for epg.pw China](https://geschirr92.github.io/iptv-sources/list/cn.list) | 109 | - |
+| epg.pw China | [cn.m3u](https://geschirr92.github.io/iptv-sources/cn.m3u) <br> [cn.txt](https://geschirr92.github.io/iptv-sources/txt/cn.txt) | [List for epg.pw China](https://geschirr92.github.io/iptv-sources/list/cn.list) | 108 | - |
 | epg.pw China National | [cn_n.m3u](https://geschirr92.github.io/iptv-sources/cn_n.m3u) <br> [cn_n.txt](https://geschirr92.github.io/iptv-sources/txt/cn_n.txt) | [List for epg.pw China National](https://geschirr92.github.io/iptv-sources/list/cn_n.list) | 8 | - |
 | epg.pw China Country | [cn_c.m3u](https://geschirr92.github.io/iptv-sources/cn_c.m3u) <br> [cn_c.txt](https://geschirr92.github.io/iptv-sources/txt/cn_c.txt) | [List for epg.pw China Country](https://geschirr92.github.io/iptv-sources/list/cn_c.list) | 104 | - |
 | epg.pw China Province | [cn_p.m3u](https://geschirr92.github.io/iptv-sources/cn_p.m3u) <br> [cn_p.txt](https://geschirr92.github.io/iptv-sources/txt/cn_p.txt) | [List for epg.pw China Province](https://geschirr92.github.io/iptv-sources/list/cn_p.list) | 34 | - |
@@ -150,11 +150,11 @@ EPG 来源：
 | --- | --- | ---------- |
 | 112114.xyz | [112114_xyz.xml](https://geschirr92.github.io/iptv-sources/epg/112114_xyz.xml) | - |
 | fanmingming/live | [fmml.xml](https://geschirr92.github.io/iptv-sources/epg/fmml.xml) | - |
-| 51zmt.top | [51zmt.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt.xml) | - |
+| 51zmt.top | [51zmt.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt.xml) | ✅ |
 | 51zmt.top cc | [51zmt_cc.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Fri Dec 25 2026 19:34:35 GMT+0000 (Coordinated Universal Time)**
+Updated at **Fri Dec 25 2026 23:42:24 GMT+0000 (Coordinated Universal Time)**
 
 ## LICENSE
 
