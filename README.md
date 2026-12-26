@@ -134,11 +134,11 @@ EPG 来源：
 | iptv.org stream China 112114 | [o_s_cn_112114.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_112114.m3u) <br> [o_s_cn_112114.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_112114.txt) | [List for iptv.org stream China 112114](https://geschirr92.github.io/iptv-sources/list/o_s_cn_112114.list) | 16 | - |
 | iptv.org stream China CCTV | [o_s_cn_cctv.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_cctv.m3u) <br> [o_s_cn_cctv.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_cctv.txt) | [List for iptv.org stream China CCTV](https://geschirr92.github.io/iptv-sources/list/o_s_cn_cctv.list) | 14 | - |
 | iptv.org stream China CGTN | [o_s_cn_cgtn.m3u](https://geschirr92.github.io/iptv-sources/o_s_cn_cgtn.m3u) <br> [o_s_cn_cgtn.txt](https://geschirr92.github.io/iptv-sources/txt/o_s_cn_cgtn.txt) | [List for iptv.org stream China CGTN](https://geschirr92.github.io/iptv-sources/list/o_s_cn_cgtn.list) | 12 | - |
-| epg.pw China | [cn.m3u](https://geschirr92.github.io/iptv-sources/cn.m3u) <br> [cn.txt](https://geschirr92.github.io/iptv-sources/txt/cn.txt) | [List for epg.pw China](https://geschirr92.github.io/iptv-sources/list/cn.list) | 110 | - |
+| epg.pw China | [cn.m3u](https://geschirr92.github.io/iptv-sources/cn.m3u) <br> [cn.txt](https://geschirr92.github.io/iptv-sources/txt/cn.txt) | [List for epg.pw China](https://geschirr92.github.io/iptv-sources/list/cn.list) | 107 | - |
 | epg.pw China National | [cn_n.m3u](https://geschirr92.github.io/iptv-sources/cn_n.m3u) <br> [cn_n.txt](https://geschirr92.github.io/iptv-sources/txt/cn_n.txt) | [List for epg.pw China National](https://geschirr92.github.io/iptv-sources/list/cn_n.list) | 8 | - |
 | epg.pw China Country | [cn_c.m3u](https://geschirr92.github.io/iptv-sources/cn_c.m3u) <br> [cn_c.txt](https://geschirr92.github.io/iptv-sources/txt/cn_c.txt) | [List for epg.pw China Country](https://geschirr92.github.io/iptv-sources/list/cn_c.list) | 104 | - |
 | epg.pw China Province | [cn_p.m3u](https://geschirr92.github.io/iptv-sources/cn_p.m3u) <br> [cn_p.txt](https://geschirr92.github.io/iptv-sources/txt/cn_p.txt) | [List for epg.pw China Province](https://geschirr92.github.io/iptv-sources/list/cn_p.list) | 34 | - |
-| epg.pw All | [all.m3u](https://geschirr92.github.io/iptv-sources/all.m3u) <br> [all.txt](https://geschirr92.github.io/iptv-sources/txt/all.txt) | [List for epg.pw All](https://geschirr92.github.io/iptv-sources/list/all.list) | 121 | - |
+| epg.pw All | [all.m3u](https://geschirr92.github.io/iptv-sources/all.m3u) <br> [all.txt](https://geschirr92.github.io/iptv-sources/txt/all.txt) | [List for epg.pw All](https://geschirr92.github.io/iptv-sources/list/all.list) | 122 | - |
 | qwerttvv/Beijing-IPTV IPTV Unicom | [q_bj_iptv_unicom.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_unicom.m3u) <br> [q_bj_iptv_unicom.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_unicom.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_unicom.list) | 135 | - |
 | qwerttvv/Beijing-IPTV IPTV Unicom Multicast | [q_bj_iptv_unicom_m.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_unicom_m.m3u) <br> [q_bj_iptv_unicom_m.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_unicom_m.txt) | [List for qwerttvv/Beijing-IPTV IPTV Unicom Multicast](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_unicom_m.list) | 135 | - |
 | qwerttvv/Beijing-IPTV IPTV Mobile | [q_bj_iptv_mobile.m3u](https://geschirr92.github.io/iptv-sources/q_bj_iptv_mobile.m3u) <br> [q_bj_iptv_mobile.txt](https://geschirr92.github.io/iptv-sources/txt/q_bj_iptv_mobile.txt) | [List for qwerttvv/Beijing-IPTV IPTV Mobile](https://geschirr92.github.io/iptv-sources/list/q_bj_iptv_mobile.list) | 135 | - |
@@ -154,7 +154,7 @@ EPG 来源：
 | 51zmt.top cc | [51zmt_cc.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_cc.xml) | ✅ |
 | 51zmt.top difang | [51zmt_df.xml](https://geschirr92.github.io/iptv-sources/epg/51zmt_df.xml) | ✅ |
 
-Updated at **Sat Dec 26 2026 12:27:25 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sat Dec 26 2026 18:38:23 GMT+0000 (Coordinated Universal Time)**
 
 ## LICENSE
 
