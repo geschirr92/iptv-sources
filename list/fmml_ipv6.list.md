@@ -87,4 +87,4 @@
 | 81 | CGTN西语 | 0472.org | <https://0472.org/hls/cgtnx.m3u8> |
 | 82 | CGTN阿语 | 0472.org | <https://0472.org/hls/cgtna.m3u8> |
 
-Updated at **Sun Dec 27 2026 18:43:21 GMT+0000 (Coordinated Universal Time)**
+Updated at **Sun Dec 27 2026 23:29:54 GMT+0000 (Coordinated Universal Time)**
